@@ -10,6 +10,7 @@ const allCardCount = document.getElementById('All-card-section');
 const mainContainer = document.querySelector('main');
 const filteredSection = document.getElementById('filtered-section')
 const noJobSection = document.getElementById('No-job')
+const jobsCount = document.getElementById('jobs-count')
 console.log(noJobSection);
 
 const allFilterBtn = document.getElementById('all-filter-btn');
@@ -141,7 +142,7 @@ function renderInterview() {
   console.log(interviewList);
   if(interviewList.length === 0){
     // console.log('inside')
-    noJobSection.classList.remove('hidden')
+    noJobSection.classList.add('hidden')
     return;
   }
 
