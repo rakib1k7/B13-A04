@@ -33,6 +33,8 @@ function calculateCount (){
 calculateCount ()
 
 function toggleStyle(id){
+   console.log(id);
+  // jobsCount.innerText = calculateCount;
 
     allFilterBtn.classList.remove('bg-blue-500', 'text-white');
     interviewFilterBtn.classList.remove('bg-blue-500', 'text-white');
@@ -54,6 +56,8 @@ function toggleStyle(id){
         interviewSection.classList.remove('hidden');
          rejectedSection.classList.add('hidden');
          renderInterview()
+         jobsCount.innerText = interview.innerText;
+         console.log(interview.innerText);
     }
 
      else if(id == 'rejected-filter-btn'){
@@ -61,6 +65,7 @@ function toggleStyle(id){
         interviewSection.classList.add('hidden');
         rejectedSection.classList.remove('hidden');
         renderReject();
+        jobsCount.innerText = rejectedList.length;
 
     }
     else{
@@ -184,7 +189,6 @@ function renderInterview() {
 
 function renderReject() {
   rejectedSection.innerHTML = '';
-  // console.log(rejectedList);
   if(rejectedList.length === 0){
   noJobSection.classList.remove('hidden')
   return;
